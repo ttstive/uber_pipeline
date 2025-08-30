@@ -1,0 +1,14 @@
+.git
+.env
+.DS_Store
+airflow_settings.yaml
+__pycache__/
+astro
+.venv
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+.*/project_uber_venv
+.*/project_uber_venv/bin/python3
+.*/project_uber_venv/bin/python3.11
